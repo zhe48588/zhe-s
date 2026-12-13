@@ -16,5 +16,5 @@ print(list1)
 join()--合并列表里面的字符串数据为一个大字符串
 """
 zhe1 = ['11','22','33']
-zhe2 = 'and'.join(zhe1)
+zhe2 = '...'.join(zhe1)
 print(zhe2)

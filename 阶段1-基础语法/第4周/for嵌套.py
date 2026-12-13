@@ -12,10 +12,10 @@ m = int(input('输入长为:'))
 n = int(input('输入宽为:'))
 for i in range(m):
     #每次输出以空字符串结束
-    for i in range(n):
+    for j in range(n):
         print('*',end='')
     print()
-
+#与while九九乘法表i j 联动同理
 
 
 

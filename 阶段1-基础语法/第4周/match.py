@@ -1,7 +1,7 @@
 #模式匹配match...case
-day = int(input('输入星期1-7:'))
+day = input('输入星期1-7:')
 match day:
-    case 1:
+    case '1':
         print('星期一')
     case '2':
         print('2')

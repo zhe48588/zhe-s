@@ -12,3 +12,10 @@ print(str1.startswith('zhe'))
 
 print(str1.endswith('python'))
 print(str1.endswith('Python'))
+
+'''
+isalpha()如果字符串至少有一个字符并且所有字符都是字母则返回True,否则False
+isdigit()如果字符串只包含数字则返回True否则返回False
+isalnum()如果字符串至少有一个字符并且所有字符都是字母或数字则返回True,否则False
+isspace()如果字符串只包含空白则返回True否则
+'''

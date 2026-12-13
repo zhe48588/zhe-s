@@ -9,7 +9,7 @@ match yunsuanfu :
         print(num1-num2)
     case "*" :
         print(num1*num2)
-    case "/" if num2 !=0:
+    case "/" if num2 !=0: #可以在case条件后直接加if语句进行判断
         print(num1/num2)
     case _:
         print('错误')
