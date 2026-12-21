@@ -1,5 +1,5 @@
 import random
-num = random.randint(1,100)
+num = random.randint(1,100)#必须在循环外面，否则每次循环都会生成一个新的随机数
 while True:
     player = input('输入一个整数:')
     if not player.isdigit():
@@ -17,3 +17,4 @@ while True:
         print('游戏结束，系统退出')
         break
 
+print(f'生成的随机数为{num}')
