@@ -16,3 +16,6 @@ del s[6]
 print(s)
 
 #指定的索引超出范围会报错
+#遍历
+for item in s:
+    print(item)
